@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pendaftaran Pasien - PUSDIG Puskesmas Rawajitu Timur</title>
+<!-- Google Fonts: Plus Jakarta Sans & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Google Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration verbatim as mandated -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#008378",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#4fdbc8",
+            "on-tertiary-fixed": "#00201c",
+            "tertiary": "#00685d",
+            "inverse-primary": "#6bd8cb",
+            "surface-container-low": "#f2f3ff",
+            "surface-container-lowest": "#ffffff",
+            "on-background": "#131b2e",
+            "tertiary-fixed": "#71f8e4",
+            "secondary-container": "#99efe5",
+            "surface-variant": "#dae2fd",
+            "on-primary-fixed-variant": "#005049",
+            "tertiary-container": "#008376",
+            "outline-variant": "#bcc9c6",
+            "on-primary-fixed": "#00201d",
+            "error-container": "#ffdad6",
+            "surface": "#faf8ff",
+            "on-error": "#ffffff",
+            "surface-bright": "#faf8ff",
+            "on-tertiary-fixed-variant": "#005048",
+            "on-secondary-container": "#006f67",
+            "outline": "#6d7a77",
+            "inverse-surface": "#283044",
+            "secondary-fixed-dim": "#80d5cb",
+            "on-primary": "#ffffff",
+            "primary": "#00685f",
+            "on-tertiary-container": "#f4fffb",
+            "secondary": "#006a63",
+            "surface-dim": "#d2d9f4",
+            "secondary-fixed": "#9cf2e8",
+            "error": "#ba1a1a",
+            "on-primary-container": "#f4fffc",
+            "surface-tint": "#006a61",
+            "inverse-on-surface": "#eef0ff",
+            "on-surface-variant": "#3d4947",
+            "on-secondary-fixed": "#00201d",
+            "background": "#faf8ff",
+            "surface-container-high": "#e2e7ff",
+            "on-secondary-fixed-variant": "#00504a",
+            "primary-fixed-dim": "#6bd8cb",
+            "primary-fixed": "#89f5e7",
+            "surface-container-highest": "#dae2fd",
+            "on-tertiary": "#ffffff",
+            "on-surface": "#131b2e",
+            "on-secondary": "#ffffff",
+            "surface-container": "#eaedff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "margin": "1rem",
+            "gutter-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "margin-md": "1.5rem",
+            "margin-lg": "2rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"]
+          },
+          "fontSize": {
+            "label-sm": ["0.6875rem", { "lineHeight": "0.875rem", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "headline-sm": ["1.125rem", { "lineHeight": "1.5rem", "letterSpacing": "0", "fontWeight": "600" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1.125rem", "fontWeight": "400" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.375rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-lg": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "400" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased font-body-md flex min-h-screen">
+<!-- ========================================================================= -->
+<!-- LEFT SIDEBAR (SideNavBar Component Blueprint from Shared JSON)            -->
+<!-- ========================================================================= -->
+<aside class="fixed top-0 left-0 h-screen w-64 border-r border-outline-variant dark:border-outline z-30 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none flex flex-col justify-between p-4 overflow-y-auto custom-scrollbar">
+<!-- Top Brand / Logo -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 px-2 py-1">
+<div class="w-10 h-10 rounded-xl bg-primary-container/10 flex items-center justify-center p-1.5 border border-primary/20 shrink-0">
+<img alt="Logo Puskesmas Rawajitu Timur PUSDIG" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XEucmN0qBPWzzJrmtJN-4IeYekIkO_o345FJF2xVYIts9OLYTVhGQjMFWfSWUE64td6Q83F7zpLS5Mf-GM0JRCTLj-oO3JZPwH0lVv8bIcqP9JDbLUCKNdY94RgM9t0cpzyuO8ZkksnlEvMs806XERP4S2oeCmiZq4rNPgskFAsFUDHDU1NpsN1cqea43_lFaeFQJXHQROeFE0Rig0q_4CIZFhMXdL4V6FdqS7B59WP1aoHCRnBucS-A"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<div class="flex items-center gap-1.5">
+<span class="text-headline-sm font-headline-sm font-bold text-primary dark:text-inverse-primary tracking-tight">PUSDIG</span>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-primary-container text-on-primary-container uppercase">Faskes</span>
+</div>
+<span class="text-body-sm font-body-sm text-on-surface-variant truncate">PKM Rawajitu Timur</span>
+</div>
+</div>
+<!-- Navigation Menu Tabs -->
+<nav class="flex flex-col gap-1.5 mt-2">
+<!-- 1. Ringkasan Dashboard (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-inverse-on-surface font-medium hover:bg-surface-container dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-outline">dashboard</span>
+<span class="font-label-lg text-label-lg">Ringkasan Dashboard</span>
+</a>
+<!-- 2. Pendaftaran Pasien (ACTIVE) -->
+<a class="flex items-center justify-between px-3 py-2.5 rounded-lg bg-secondary-container dark:bg-primary text-on-secondary-container dark:text-on-primary font-semibold transition-all" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">how_to_reg</span>
+<span class="font-label-lg text-label-lg">Pendaftaran Pasien</span>
+</div>
+<span class="px-2 py-0.5 text-label-sm font-label-sm bg-primary text-on-primary rounded-full shadow-sm">24</span>
+</a>
+<!-- 3. Pelayanan Poliklinik (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-inverse-on-surface font-medium hover:bg-surface-container dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-outline">stethoscope</span>
+<span class="font-label-lg text-label-lg">Pelayanan Poliklinik</span>
+</a>
+<!-- 4. RME Pasien (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-inverse-on-surface font-medium hover:bg-surface-container dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-outline">folder_shared</span>
+<span class="font-label-lg text-label-lg">RME Pasien</span>
+</a>
+<!-- 5. Kasir & Pembayaran (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-inverse-on-surface font-medium hover:bg-surface-container dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-outline">point_of_sale</span>
+<span class="font-label-lg text-label-lg">Kasir &amp; Pembayaran</span>
+</a>
+<!-- 6. Farmasi & Resep (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-inverse-on-surface font-medium hover:bg-surface-container dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-outline">medication</span>
+<span class="font-label-lg text-label-lg">Farmasi &amp; Resep</span>
+</a>
+<!-- 7. Laporan Kemenkes (Inactive) -->
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant dark:text-inverse-on-surface font-medium hover:bg-surface-container dark:hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined text-outline">analytics</span>
+<span class="font-label-lg text-label-lg">Laporan Kemenkes</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Sidebar Section -->
+<div class="flex flex-col gap-3 pt-4 border-t border-outline-variant/40">
+<!-- Connectivity Indicator Card -->
+<div class="p-3 rounded-lg bg-surface-container-low border border-outline-variant/30 flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+</span>
+<span class="text-label-sm font-label-sm text-primary font-bold">Koneksi Terhubung: SatuSehat &amp; BPJS PCare</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Sinkronisasi otomatis berjalan normal setiap 30 detik.</p>
+<span class="text-[11px] font-semibold text-outline tracking-wider mt-1">PUSDIG v2.4.1 (Stable Release)</span>
+</div>
+<!-- Footer navigation -->
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-on-surface-variant text-label-md font-label-md hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined text-outline text-lg">settings</span>
+<span>Pengaturan Faskes</span>
+</a>
+<a class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-on-surface-variant text-label-md font-label-md hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined text-outline text-lg">help</span>
+<span>Bantuan &amp; Panduan</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- ========================================================================= -->
+<!-- MAIN WORKSPACE CONTAINER (ml-64 for Fixed Left Sidebar)                   -->
+<!-- ========================================================================= -->
+<div class="ml-64 flex-1 flex flex-col min-w-0 bg-surface">
+<!-- TOP BAR (TopNavBar Component Blueprint from Shared JSON) -->
+<header class="sticky top-0 z-20 flex justify-between items-center h-16 px-6 bg-surface-container-lowest dark:bg-inverse-surface border-b border-outline-variant/50 shadow-sm">
+<!-- Left side: Fast Patient Global Search -->
+<div class="flex items-center gap-4 flex-1 max-w-lg">
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant/60 rounded-lg text-body-md font-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Cari Pasien (No. RM / NIK / Nama)..." type="text"/>
+</div>
+</div>
+<!-- Center status chips: Integrasi Faskes & Tanggal Operasional -->
+<div class="hidden xl:flex items-center gap-3">
+<div class="flex items-center gap-2 px-3 py-1 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-full text-label-sm font-label-sm">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span>SatuSehat Terhubung</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1 bg-teal-50 border border-teal-200 text-teal-800 rounded-full text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<span>BPJS PCare Sinkron</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 bg-surface-container-low border border-outline-variant/40 rounded-full text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-sm">today</span>
+<span>Hari ini, 24 Mei 2024</span>
+</div>
+</div>
+<!-- Right Actions: Sync, Notifications, Petugas Profile -->
+<div class="flex items-center gap-3.5">
+<button class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" title="Sinkronisasi Data">
+<span class="material-symbols-outlined text-xl">sync</span>
+</button>
+<button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" title="Notifikasi Baru">
+<span class="material-symbols-outlined text-xl">notifications</span>
+<span class="absolute top-1.5 right-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-error text-[10px] font-bold text-on-error">5</span>
+</button>
+<div class="h-6 w-px bg-outline-variant/60"></div>
+<!-- User Petugas Info & Avatar -->
+<div class="flex items-center gap-3 pl-1">
+<div class="flex flex-col text-right hidden md:block">
+<span class="text-label-md font-label-md font-bold text-on-surface leading-tight">Siti Rahmawati, S.Kep</span>
+<span class="text-label-sm font-label-sm text-outline">Admin Pendaftaran &amp; Kasir</span>
+</div>
+<div class="relative w-10 h-10 rounded-full overflow-hidden border-2 border-primary/30 ring-2 ring-primary/10 shrink-0">
+<img alt="Foto Profil Petugas Loket Pendaftaran" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WeSyGS1hf4jQtvbUyNM8n8rkGc6AlqZfHGud2s7LH0Xdmwm0Zn4q1v-o0tcrXpCNSET26A61O81imklvGfqGCZnoPTqKEQ2kd2fK3lXvebPY1ImxTThpJk4nYobUfisFZAlJ9r1QqupcZgcd3SSG7-2V3-0iD1dofNFrgswx2scK87T-b9WaVWdcFim1FrDNcX4s7izGS1xDYRCpXuPZY30J619WDd7Yp5mO0CjIpHJM6IQGnXVNtPW2Q"/>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN OPERATIONAL CANVAS -->
+<main class="p-6 flex flex-col gap-6 max-w-7xl w-full mx-auto">
+<!-- Breadcrumbs & Page Header Title Bar -->
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-outline mb-1">
+<span class="text-primary font-semibold">Operasional Harian</span>
+<span>•</span>
+<span class="text-on-surface-variant">Loket Pendaftaran &amp; Registrasi</span>
+</div>
+<h1 class="text-headline-lg font-headline-lg text-on-surface tracking-tight">Pendaftaran &amp; Antrean Pasien</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mt-0.5">
+            Manajemen registrasi pasien baru/lama, verifikasi NIK &amp; kepesertaan, serta pemanggilan antrean loket poliklinik.
+          </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-2.5 flex-wrap">
+<button class="flex items-center gap-2 px-3.5 py-2 bg-surface-container-lowest border border-outline-variant/80 rounded-lg text-on-surface-variant text-label-md font-label-md hover:bg-surface-container-low hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-lg">sync</span>
+<span>Sinkronisasi PCare</span>
+</button>
+<button class="flex items-center gap-2 px-3.5 py-2 bg-surface-container-lowest border border-outline-variant/80 rounded-lg text-on-surface-variant text-label-md font-label-md hover:bg-surface-container-low hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-lg">print</span>
+<span>Cetak No. Antrean Mandiri</span>
+</button>
+<!-- Primary Trigger Button: Open Register Modal -->
+<button class="flex items-center gap-2 px-4 py-2 bg-primary hover:bg-primary-container text-on-primary rounded-lg text-label-md font-label-md shadow-sm transition-all focus:ring-2 focus:ring-offset-2 focus:ring-primary" id="btnOpenModal">
+<span class="material-symbols-outlined text-lg">person_add</span>
+<span>+ Daftarkan Pasien Baru</span>
+</button>
+</div>
+</div>
+<!-- ========================================================================= -->
+<!-- 4 METRIC SUMMARY CARDS                                                    -->
+<!-- ========================================================================= -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Metric 1: Total Hari Ini -->
+<div class="relative bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-sm overflow-hidden group hover:border-primary/40 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+<div class="flex justify-between items-start">
+<div>
+<span class="text-label-md font-label-md text-on-surface-variant">Total Terdaftar Hari Ini</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="text-headline-xl font-headline-xl text-on-surface">148</span>
+<span class="text-label-sm font-label-sm text-outline">Pasien</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-teal-50 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">groups</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-1.5 text-label-sm font-label-sm text-emerald-700">
+<span class="material-symbols-outlined text-base">trending_up</span>
+<span>+14% vs kemarin (130 pasien)</span>
+</div>
+</div>
+<!-- Metric 2: Menunggu Antrean -->
+<div class="relative bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-sm overflow-hidden group hover:border-amber-400 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-1 bg-amber-500"></div>
+<div class="flex justify-between items-start">
+<div>
+<span class="text-label-md font-label-md text-on-surface-variant">Menunggu Antrean</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="text-headline-xl font-headline-xl text-amber-600">24</span>
+<span class="text-label-sm font-label-sm text-outline">Pasien</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">hourglass_top</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-1.5 text-label-sm font-label-sm text-amber-800">
+<span class="material-symbols-outlined text-base">schedule</span>
+<span>Waktu tunggu rata-rata: <strong>8 mnt</strong></span>
+</div>
+</div>
+<!-- Metric 3: Sedang Dilayani -->
+<div class="relative bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-sm overflow-hidden group hover:border-blue-400 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-1 bg-blue-600"></div>
+<div class="flex justify-between items-start">
+<div>
+<span class="text-label-md font-label-md text-on-surface-variant">Sedang Dilayani</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="text-headline-xl font-headline-xl text-blue-700">18</span>
+<span class="text-label-sm font-label-sm text-outline">Pasien</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">stethoscope</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-1.5 text-label-sm font-label-sm text-on-surface-variant truncate">
+<span class="w-2 h-2 rounded-full bg-blue-500"></span>
+<span>Poli Umum, Gigi, KIA, &amp; UGD</span>
+</div>
+</div>
+<!-- Metric 4: Proporsi Pasien BPJS vs Mandiri -->
+<div class="relative bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-sm overflow-hidden group hover:border-teal-500 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-1 bg-emerald-600"></div>
+<div class="flex justify-between items-start">
+<div>
+<span class="text-label-md font-label-md text-on-surface-variant">Proporsi Pasien</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="text-headline-lg font-headline-lg text-emerald-700">112</span>
+<span class="text-body-sm font-body-sm text-outline">BPJS /</span>
+<span class="text-headline-lg font-headline-lg text-on-surface">36</span>
+<span class="text-body-sm font-body-sm text-outline">Umum</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">assignment_turned_in</span>
+</div>
+</div>
+<div class="mt-3 flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-emerald-700 font-bold">76% BPJS</span>
+<span class="text-outline">24% Non-BPJS</span>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- FILTER CLUSTERS & TABS                                                    -->
+<!-- ========================================================================= -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 shadow-sm p-4 flex flex-col gap-4">
+<!-- Poli Quick Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 border-b border-outline-variant/30 custom-scrollbar">
+<button class="px-3.5 py-1.5 rounded-lg text-label-md font-label-md bg-primary text-on-primary font-semibold whitespace-nowrap shadow-xs">
+            Semua Poli (148)
+          </button>
+<button class="px-3.5 py-1.5 rounded-lg text-label-md font-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors whitespace-nowrap">
+            Poli Umum (52)
+          </button>
+<button class="px-3.5 py-1.5 rounded-lg text-label-md font-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors whitespace-nowrap">
+            Poli Gigi &amp; Mulut (20)
+          </button>
+<button class="px-3.5 py-1.5 rounded-lg text-label-md font-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors whitespace-nowrap">
+            Poli KIA &amp; KB (30)
+          </button>
+<button class="px-3.5 py-1.5 rounded-lg text-label-md font-label-md text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 transition-colors whitespace-nowrap font-bold">
+            UGD / Darurat (14)
+          </button>
+<button class="px-3.5 py-1.5 rounded-lg text-label-md font-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors whitespace-nowrap">
+            Laboratorium (25)
+          </button>
+<button class="px-3.5 py-1.5 rounded-lg text-label-md font-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors whitespace-nowrap">
+            Lansia / Prioritas (7)
+          </button>
+</div>
+<!-- Filter & Search Controls Row -->
+<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
+<div class="flex items-center gap-3 flex-1">
+<div class="relative w-full max-w-sm">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg">filter_alt</span>
+</span>
+<input class="w-full pl-9 pr-3 py-1.5 bg-surface border border-outline-variant/70 rounded-lg text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary" placeholder="Cari No. RM, NIK, atau Nama..." type="text"/>
+</div>
+<div class="relative w-44">
+<select class="w-full pl-3 pr-8 py-1.5 bg-surface border border-outline-variant/70 rounded-lg text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary">
+<option>Semua Status Antrean</option>
+<option>Menunggu</option>
+<option>Dipanggil</option>
+<option>Selesai</option>
+<option>UGD / Emergency</option>
+</select>
+</div>
+<div class="relative w-44">
+<select class="w-full pl-3 pr-8 py-1.5 bg-surface border border-outline-variant/70 rounded-lg text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary">
+<option>Status BPJS: Semua</option>
+<option>BPJS Aktif</option>
+<option>Non-BPJS Mandiri</option>
+<option>BPJS Belum Sinkron</option>
+</select>
+</div>
+</div>
+<!-- Table Controls Right -->
+<div class="flex items-center gap-2">
+<span class="text-label-sm font-label-sm text-outline hidden sm:inline">Menampilkan 6 dari 148 pasien</span>
+<button class="p-2 border border-outline-variant/70 rounded-lg hover:bg-surface-container text-on-surface-variant transition-colors" title="Muat Ulang Antrean">
+<span class="material-symbols-outlined text-lg">refresh</span>
+</button>
+</div>
+</div>
+<!-- ========================================================================= -->
+<!-- DATA TABLE: DAFTAR PASIEN HARI INI                                        -->
+<!-- ========================================================================= -->
+<div class="overflow-x-auto rounded-lg border border-outline-variant/50">
+<table class="w-full text-left border-collapse text-body-sm font-body-sm">
+<thead class="bg-surface-container-low border-b border-outline-variant/60 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+<tr>
+<th class="py-3 px-3.5 text-center" scope="col">No Antrean</th>
+<th class="py-3 px-3.5" scope="col">No RM</th>
+<th class="py-3 px-3.5" scope="col">Nama Pasien &amp; Usia</th>
+<th class="py-3 px-3.5" scope="col">NIK (KTP)</th>
+<th class="py-3 px-3.5 text-center" scope="col">Kunjungan</th>
+<th class="py-3 px-3.5" scope="col">Poli Tujuan &amp; Dokter</th>
+<th class="py-3 px-3.5" scope="col">Status BPJS</th>
+<th class="py-3 px-3.5 text-center" scope="col">Status Antrean</th>
+<th class="py-3 px-3.5 text-right" scope="col">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/30 bg-surface-container-lowest">
+<!-- Row 1: Dipanggil (Poli Penyakit Umum) -->
+<tr class="hover:bg-teal-50/40 transition-colors">
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-block px-2.5 py-1 rounded-md bg-secondary-container text-on-secondary-container font-mono font-bold text-xs tracking-wider border border-teal-200">
+                    A-042
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs font-semibold text-primary">RM-2024-0895</td>
+<td class="py-2.5 px-3.5">
+<div class="font-bold text-on-surface text-body-md">Budi Santoso</div>
+<div class="text-[11px] text-outline">Laki-laki • 42 Tahun</div>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span>1806011409820001</span>
+<span class="material-symbols-outlined text-emerald-600 text-sm" title="Terverifikasi Dukcapil">check_circle</span>
+</div>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                    Lama
+                  </span>
+</td>
+<td class="py-2.5 px-3.5">
+<div class="font-medium text-on-surface">Poli Penyakit Umum</div>
+<div class="text-[11px] text-outline">dr. Anita Wijaya, Sp.PD</div>
+</td>
+<td class="py-2.5 px-3.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-300">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                    BPJS Aktif
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-800 border border-blue-300 animate-pulse">
+<span class="material-symbols-outlined text-sm">volume_up</span>
+                    Dipanggil
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-2.5 py-1 bg-primary text-on-primary rounded text-xs font-semibold hover:bg-primary-container transition-colors flex items-center gap-1 shadow-xs" title="Panggil Ulang Suara">
+<span class="material-symbols-outlined text-sm">campaign</span>
+<span>Panggil</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-on-surface transition-colors" title="Rincian Pasien">
+<span class="material-symbols-outlined text-base">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Menunggu (Poli KIA & KB) -->
+<tr class="hover:bg-teal-50/40 transition-colors">
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-block px-2.5 py-1 rounded-md bg-secondary-container text-on-secondary-container font-mono font-bold text-xs tracking-wider border border-teal-200">
+                    C-028
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs font-semibold text-primary">RM-2024-1102</td>
+<td class="py-2.5 px-3.5">
+<div class="font-bold text-on-surface text-body-md">Dewi Anggraini</div>
+<div class="text-[11px] text-outline">Perempuan • 28 Tahun (Hamil G2P1A0)</div>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span>1806015504960003</span>
+<span class="material-symbols-outlined text-emerald-600 text-sm" title="Terverifikasi Dukcapil">check_circle</span>
+</div>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-purple-100 text-purple-800 border border-purple-200">
+                    Baru
+                  </span>
+</td>
+<td class="py-2.5 px-3.5">
+<div class="font-medium text-on-surface">Poli KIA &amp; KB</div>
+<div class="text-[11px] text-outline">Bdn. Nurhasanah, S.Tr.Keb</div>
+</td>
+<td class="py-2.5 px-3.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-300">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                    BPJS Aktif
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 border border-amber-300">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    Menunggu
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-2.5 py-1 bg-surface-container border border-outline-variant/80 text-on-surface rounded text-xs font-semibold hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">campaign</span>
+<span>Panggil</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-on-surface transition-colors" title="Rincian Pasien">
+<span class="material-symbols-outlined text-base">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: UGD / Emergency (Prioritas Triage Merah) -->
+<tr class="bg-rose-50/50 hover:bg-rose-100/50 transition-colors">
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-block px-2.5 py-1 rounded-md bg-rose-600 text-white font-mono font-bold text-xs tracking-wider shadow-xs animate-bounce">
+                    UGD-03
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs font-bold text-rose-700">RM-2024-1144</td>
+<td class="py-2.5 px-3.5">
+<div class="font-bold text-rose-950 text-body-md flex items-center gap-1">
+<span>Ahmad Subarjo</span>
+<span class="material-symbols-outlined text-error text-base">warning</span>
+</div>
+<div class="text-[11px] text-rose-700">Laki-laki • 55 Th • Cedera Trauma Kepala</div>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs text-on-surface-variant">1806012211690002</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-rose-200 text-rose-900 border border-rose-300">
+                    Darurat
+                  </span>
+</td>
+<td class="py-2.5 px-3.5">
+<div class="font-bold text-rose-900">UGD 24 Jam (Bed 02)</div>
+<div class="text-[11px] text-rose-700">dr. Rizky Setiadi (Dokter Jaga)</div>
+</td>
+<td class="py-2.5 px-3.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-300">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                    BPJS Aktif
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800 border border-rose-300">
+<span class="w-2 h-2 rounded-full bg-rose-600"></span>
+                    UGD / Emergency
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-2.5 py-1 bg-error text-on-error rounded text-xs font-bold hover:bg-red-700 transition-colors flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-sm">emergency</span>
+<span>Tangani</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-on-surface transition-colors" title="Rincian Pasien">
+<span class="material-symbols-outlined text-base">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Menunggu (Poli Gigi & Mulut - Pasien Non-BPJS / Mandiri) -->
+<tr class="hover:bg-teal-50/40 transition-colors">
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-block px-2.5 py-1 rounded-md bg-secondary-container text-on-secondary-container font-mono font-bold text-xs tracking-wider border border-teal-200">
+                    B-015
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs font-semibold text-primary">RM-2024-0412</td>
+<td class="py-2.5 px-3.5">
+<div class="font-bold text-on-surface text-body-md">Hendra Kusuma</div>
+<div class="text-[11px] text-outline">Laki-laki • 34 Tahun</div>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span>1806010508900004</span>
+<span class="material-symbols-outlined text-emerald-600 text-sm" title="Terverifikasi Dukcapil">check_circle</span>
+</div>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                    Lama
+                  </span>
+</td>
+<td class="py-2.5 px-3.5">
+<div class="font-medium text-on-surface">Poli Gigi &amp; Mulut</div>
+<div class="text-[11px] text-outline">drg. Hendra Pratama</div>
+</td>
+<td class="py-2.5 px-3.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-800 border border-blue-200">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>
+                    Non-BPJS (Umum)
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 border border-amber-300">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    Menunggu
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-2.5 py-1 bg-surface-container border border-outline-variant/80 text-on-surface rounded text-xs font-semibold hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">campaign</span>
+<span>Panggil</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-on-surface transition-colors" title="Rincian Pasien">
+<span class="material-symbols-outlined text-base">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Selesai (Poli Umum) -->
+<tr class="hover:bg-teal-50/40 transition-colors">
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-block px-2.5 py-1 rounded-md bg-surface-container-high text-on-surface-variant font-mono font-bold text-xs tracking-wider">
+                    A-041
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs font-semibold text-outline">RM-2023-9981</td>
+<td class="py-2.5 px-3.5">
+<div class="font-bold text-on-surface text-body-md">Siti Maryam</div>
+<div class="text-[11px] text-outline">Perempuan • 61 Tahun (Geriatri)</div>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs text-on-surface-variant">1806014402630005</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                    Lama
+                  </span>
+</td>
+<td class="py-2.5 px-3.5">
+<div class="font-medium text-on-surface">Poli Penyakit Umum</div>
+<div class="text-[11px] text-outline">dr. Anita Wijaya, Sp.PD</div>
+</td>
+<td class="py-2.5 px-3.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-300">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                    BPJS Aktif
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 border border-emerald-300">
+<span class="material-symbols-outlined text-sm">check</span>
+                    Selesai
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<span class="text-xs text-outline italic mr-1">Ke Farmasi</span>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-on-surface transition-colors" title="Rincian Pasien">
+<span class="material-symbols-outlined text-base">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: Menunggu (Poli Penyakit Umum - BPJS Belum Sinkron) -->
+<tr class="hover:bg-teal-50/40 transition-colors">
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-block px-2.5 py-1 rounded-md bg-secondary-container text-on-secondary-container font-mono font-bold text-xs tracking-wider border border-teal-200">
+                    A-043
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs font-semibold text-primary">RM-2024-1145</td>
+<td class="py-2.5 px-3.5">
+<div class="font-bold text-on-surface text-body-md">Rian Pratama</div>
+<div class="text-[11px] text-outline">Laki-laki • 19 Tahun</div>
+</td>
+<td class="py-2.5 px-3.5 font-mono text-xs text-on-surface-variant">1806011905050007</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-purple-100 text-purple-800 border border-purple-200">
+                    Baru
+                  </span>
+</td>
+<td class="py-2.5 px-3.5">
+<div class="font-medium text-on-surface">Poli Penyakit Umum</div>
+<div class="text-[11px] text-outline">dr. Anita Wijaya, Sp.PD</div>
+</td>
+<td class="py-2.5 px-3.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-300">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                    BPJS Belum Sinkron
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-center">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 border border-amber-300">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    Menunggu
+                  </span>
+</td>
+<td class="py-2.5 px-3.5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-2.5 py-1 bg-surface-container border border-outline-variant/80 text-on-surface rounded text-xs font-semibold hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">campaign</span>
+<span>Panggil</span>
+</button>
+<button class="p-1 hover:bg-surface-container rounded text-outline hover:text-on-surface transition-colors" title="Rincian Pasien">
+<span class="material-symbols-outlined text-base">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Pagination -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 text-body-sm font-body-sm text-outline">
+<div class="flex items-center gap-2">
+<span>Baris per halaman:</span>
+<select class="py-1 px-2 bg-surface-container-low border border-outline-variant/60 rounded text-xs">
+<option>10</option>
+<option>25</option>
+<option>50</option>
+</select>
+<span>Menampilkan 1 - 6 dari 148 antrean</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="px-2.5 py-1 border border-outline-variant/60 rounded hover:bg-surface-container text-on-surface-variant transition-colors disabled:opacity-50 text-xs font-medium" disabled="">
+              Sebelumnya
+            </button>
+<button class="px-3 py-1 bg-primary text-on-primary rounded text-xs font-bold">1</button>
+<button class="px-3 py-1 border border-outline-variant/60 rounded hover:bg-surface-container text-on-surface-variant text-xs">2</button>
+<button class="px-3 py-1 border border-outline-variant/60 rounded hover:bg-surface-container text-on-surface-variant text-xs">3</button>
+<span class="px-1 text-xs">...</span>
+<button class="px-3 py-1 border border-outline-variant/60 rounded hover:bg-surface-container text-on-surface-variant text-xs">15</button>
+<button class="px-2.5 py-1 border border-outline-variant/60 rounded hover:bg-surface-container text-on-surface-variant transition-colors text-xs font-medium">
+              Selanjutnya
+            </button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- ========================================================================= -->
+<!-- MODAL / SLIDE-OVER: FORMULIR PENDAFTARAN PASIEN BARU                      -->
+<!-- Disajikan secara profesional dengan backdrop semi-transparan              -->
+<!-- ========================================================================= -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs transition-opacity duration-200" id="patientRegisterModal">
+<div class="relative w-full max-w-2xl bg-surface-container-lowest rounded-2xl shadow-2xl border border-outline-variant/60 flex flex-col max-h-[92vh] overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+<!-- Modal Header -->
+<div class="flex items-center justify-between px-6 py-4 border-b border-outline-variant/40 bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">person_add</span>
+</div>
+<div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface font-bold">Formulir Pendaftaran Pasien Baru</h2>
+<p class="text-body-sm font-body-sm text-outline">Registrasi identitas pasien faskes Puskesmas Rawajitu Timur &amp; pembuatan Nomor RM.</p>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container transition-colors" id="btnCloseModal" title="Tutup Modal">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<!-- Modal Body (Scrollable Form Fields) -->
+<form class="p-6 overflow-y-auto custom-scrollbar flex flex-col gap-4" id="formPendaftaran">
+<!-- Segmented Type: Jenis Kunjungan -->
+<div class="flex flex-col gap-1.5">
+<label class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Jenis Kunjungan Registrasi</label>
+<div class="grid grid-cols-2 gap-2 p-1 bg-surface-container-low rounded-xl border border-outline-variant/40">
+<label class="flex items-center justify-center gap-2 py-2 px-3 rounded-lg text-label-md font-label-md cursor-pointer bg-surface-container-lowest text-primary shadow-xs border border-primary/20 font-bold">
+<input checked="" class="hidden" name="jenis_kunjungan" type="radio" value="baru"/>
+<span class="material-symbols-outlined text-base">how_to_reg</span>
+<span>Pasien Baru (Buat RM Baru)</span>
+</label>
+<label class="flex items-center justify-center gap-2 py-2 px-3 rounded-lg text-label-md font-label-md cursor-pointer text-on-surface-variant hover:text-on-surface hover:bg-surface-container/60 transition-colors">
+<input class="hidden" name="jenis_kunjungan" type="radio" value="lama"/>
+<span class="material-symbols-outlined text-base">history</span>
+<span>Pasien Lama (Kunjungan Ulang)</span>
+</label>
+</div>
+</div>
+<!-- 2 Columns Grid Data Identitas -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Field 1: Nama Lengkap -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+              Nama Lengkap Pasien <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg">badge</span>
+</span>
+<input class="w-full pl-9 pr-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary" placeholder="cth: Hendra Setiawan" required="" type="text"/>
+</div>
+</div>
+<!-- Field 2: NIK 16 Digit dengan Tombol Cek Dukcapil -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+              NIK Pasien (16 Digit) <span class="text-error">*</span>
+</label>
+<div class="relative flex">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg">fingerprint</span>
+</span>
+<input class="w-full pl-9 pr-24 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary font-mono" maxlength="16" placeholder="180601xxxxxxxxxx" required="" type="text"/>
+<button class="absolute right-1 top-1 bottom-1 px-2.5 bg-secondary-container hover:bg-teal-200 text-on-secondary-container rounded-md text-xs font-bold transition-colors flex items-center gap-1" type="button">
+<span>Cek NIK</span>
+</button>
+</div>
+</div>
+<!-- Field 3: Nomor Kartu BPJS (Opsional) -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">No. Kartu BPJS</label>
+<span class="text-[11px] text-outline">Kosongkan jika Umum</span>
+</div>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg">credit_card</span>
+</span>
+<input class="w-full pl-9 pr-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary font-mono" placeholder="0001234567891 (13 Digit BPJS)" type="text"/>
+</div>
+</div>
+<!-- Field 4: Tanggal Lahir -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+              Tanggal Lahir <span class="text-error">*</span>
+</label>
+<input class="w-full px-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary" required="" type="date" value="1995-08-17"/>
+</div>
+<!-- Field 5: Jenis Kelamin -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+              Jenis Kelamin <span class="text-error">*</span>
+</label>
+<div class="grid grid-cols-2 gap-2">
+<label class="flex items-center justify-center gap-2 p-2 border border-primary bg-primary/5 rounded-lg cursor-pointer text-sm font-semibold text-primary">
+<input checked="" class="text-primary focus:ring-primary" name="gender" type="radio" value="L"/>
+<span>Laki-laki</span>
+</label>
+<label class="flex items-center justify-center gap-2 p-2 border border-outline-variant rounded-lg cursor-pointer text-sm font-semibold text-on-surface-variant hover:bg-surface-container-low transition-colors">
+<input class="text-primary focus:ring-primary" name="gender" type="radio" value="P"/>
+<span>Perempuan</span>
+</label>
+</div>
+</div>
+<!-- Field 6: Nomor WhatsApp / Telepon -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+              No. Handphone / WhatsApp <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-lg">call</span>
+</span>
+<input class="w-full pl-9 pr-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary font-mono" placeholder="08xxxxxxxxxx" required="" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Field 7: Alamat Domisili KTP -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+            Alamat Lengkap Sesuai KTP <span class="text-error">*</span>
+</label>
+<textarea class="w-full px-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary" placeholder="cth: Jl. Poros Rawajitu Timur No. 18, RT 02/04, Rawajitu Timur, Tulang Bawang" required="" rows="2"></textarea>
+</div>
+<!-- 2 Columns: Poli Tujuan & Triage -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Field 8: Poli Tujuan -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+              Poli / Layanan Tujuan <span class="text-error">*</span>
+</label>
+<select class="w-full px-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary" required="">
+<option value="poli_umum">Poli Penyakit Umum</option>
+<option value="poli_gigi">Poli Gigi &amp; Mulut</option>
+<option value="poli_kia">Poli KIA, Ibu &amp; Anak / KB</option>
+<option value="ugd">Pelayanan 24 Jam UGD</option>
+<option value="lab">Laboratorium &amp; Diagnostik</option>
+</select>
+</div>
+<!-- Field 9: Cara Pembayaran -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+              Metode Penjaminan Pasien <span class="text-error">*</span>
+</label>
+<select class="w-full px-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary">
+<option value="bpjs_pbi">BPJS Kesehatan (PBI Faskes PKM Rawajitu Timur)</option>
+<option value="bpjs_non_pbi">BPJS Kesehatan (Non-PBI / Mandiri)</option>
+<option value="umum">Umum / Pasien Mandiri Tunai-QRIS</option>
+</select>
+</div>
+</div>
+<!-- Field 10: Keluhan Utama / Alasan Kunjungan -->
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-on-surface font-semibold">
+            Keluhan Utama / Alasan Kunjungan
+          </label>
+<textarea class="w-full px-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary" placeholder="cth: Demam tinggi sejak 2 hari, pusing berputar, disertai batuk pilek" rows="2"></textarea>
+</div>
+</form>
+<!-- Modal Footer Action Buttons -->
+<div class="flex items-center justify-between px-6 py-4 border-t border-outline-variant/40 bg-surface-container-low">
+<button class="px-4 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-label-md font-label-md transition-colors" id="btnCancelModal" type="button">
+          Batal / Tutup
+        </button>
+<div class="flex items-center gap-2">
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-outline-variant/80 text-on-surface-variant hover:text-primary text-label-md font-label-md bg-surface-container-lowest transition-colors" type="button">
+<span class="material-symbols-outlined text-base">save</span>
+<span>Simpan Saja</span>
+</button>
+<button class="flex items-center gap-2 px-5 py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-bold text-label-md font-label-md shadow-sm transition-all focus:ring-2 focus:ring-offset-2 focus:ring-primary" form="formPendaftaran" type="submit">
+<span class="material-symbols-outlined text-lg">check_circle</span>
+<span>+ Simpan &amp; Cetak Nomor Antrean</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro-interactions Script -->
+<script>
+    const modal = document.getElementById('patientRegisterModal');
+    const btnOpen = document.getElementById('btnOpenModal');
+    const btnClose = document.getElementById('btnCloseModal');
+    const btnCancel = document.getElementById('btnCancelModal');
+    const form = document.getElementById('formPendaftaran');
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    btnOpen.addEventListener('click', openModal);
+    btnClose.addEventListener('click', closeModal);
+    btnCancel.addEventListener('click', closeModal);
+
+    // Close on backdrop click
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeModal();
+      }
+    });
+
+    // Handle form submit simulation
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Pasien Berhasil Didaftarkan!\nNomor Rekam Medis: RM-2024-1149\nNomor Antrean: A-044\nStatus: Terhubung dengan SatuSehat.');
+      closeModal();
+    });
+  </script>
+</body></html>
